@@ -1,0 +1,39 @@
+# Laravel
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/auth.json
+Homestead.json
+Homestead.yaml
+
+# Informasi sensitif & konfigurasi lokal
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.log
+
+# Cache & hasil tes
+.phpunit.result.cache
+/.phpunit.cache
+/bootstrap/cache/*.php
+
+# Editor & sistem operasi
+/.idea
+/.vscode
+/.fleet
+/.nova
+/.zed
+.phpactor.json
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Catatan internal pengerjaan (berisi akun demo & catatan revisi)
+CATATAN-*.md
+README-PERBAIKAN.md
