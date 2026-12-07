@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="public/img/banner.png" alt="Banner Satria Nusantara" width="720">
-
-# 🛡️ Satria Nusantara
+# ⚔️ Satria Nusantara ⚔️
 
 **Game kuis edukasi budaya Indonesia: bantu Gatotkaca mengalahkan Cakil lewat pengetahuanmu tentang nusantara.**
 
@@ -74,8 +72,8 @@ Setiap soal yang dijawab dengan benar menguatkan perlengkapan Gatotkaca. Semakin
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/YOUR_USERNAME/satria-nusantara.git
-cd satria-nusantara
+git clone https://github.com/bobbyekaak-beep/SatriaNusantara.git
+cd SatriaNusantara
 
 # 2. Pasang dependensi
 composer install
@@ -116,7 +114,7 @@ Akun berikut dibuat otomatis oleh `AkunSeeder` untuk keperluan uji coba **di kom
 ## 🗂️ Struktur Proyek
 
 ```
-satria-nusantara/
+SatriaNusantara/
 ├── app/
 │   ├── Console/Commands/     # Perintah artisan satria:pulihkan
 │   ├── Http/
@@ -145,7 +143,7 @@ satria-nusantara/
 | `soal` | Pertanyaan, empat opsi jawaban, kunci jawaban, penjelasan, kelas, level, dan kategori |
 | `riwayat_skor` | Catatan hasil tiap level yang pernah dimainkan pemain |
 
-## 🛡️ Keamanan & Validasi
+## 🔒 Keamanan & Validasi
 
 - Halaman yang butuh login dilindungi middleware `auth`, sedangkan halaman admin dilindungi `auth` dan `admin`.
 - Pemain yang membuka URL admin menerima **403 Akses Ditolak**.
